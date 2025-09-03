@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width",initial-scale=1.0>
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<title>AI chatbot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="chatbot-toggler">
+        <span class="material-symbols-rounded"><i class='bx bxs-comment'></i></span>
+        <span class="material-symbols-rounded"><i class='bx bx-x'></i></span>
+    </button>
+    <div class="chatbot-popup">
+        <div class="chat-header">
+            <div class="header-info">
+              <i class='bx bx-bot'></i>  
+              <h2 class="logo-text">Shudu's assistant</h2>
+            </div>
+            <button id="close-chatbot" class="material-symbol-rounded"><i class='bx bx-chevron-down' ></i></button>
+        </div>
+        <div class="chat-body">
+            <div class="message bot-message">
+                <i class='bx bx-bot'></i>
+                <div class="message-text">Hi! I'm Shudufhadzo's portfolio assistant. How can I help you learn more about his work and experience?</div>
+            </div>
+            <div class="quick-prompts">
+                <button class="prompt-btn" data-answer="I am a final-year IT student at the Central University of Technology with a strong foundation in software development and a passion for building impactful digital solutions. My technical skill set includes proficiency in C#, JavaScript, Flutter, Dart, HTML, CSS, SQL, and Microsoft technologies.">
+    About Shudufhadzo?
+  </button>
+                <button class="prompt-btn">Want to know about Shudu's skills?</button>
+                <button class="prompt-btn">Show Shudu's projects?</button>
+                <button class="prompt-btn">What experience does Shudu have?</button>
+</div>
+        </div>
+        
+        <div class="chat-footer">
+            <form action="#" class="chat-form">
+            <textarea placeholder="message...." class="message-input" required></textarea> 
+            <div class="chat-controls">
+                <button type="button" id="send-message" class="material-symbol-rounded" ><i class='bx bx-up-arrow-alt'></i>
+                </button>
+            </div>
+            </form>
+        </div>
+    </div>
+
+    <script type="module"  src="script.js" > </script>
+
+</body>
+
+
+
+
+
+</html>
